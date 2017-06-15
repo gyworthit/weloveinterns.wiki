@@ -37,7 +37,7 @@
 
     source ~/ros_catkin_ws/install_isolated/setup.bash
 
-7. 报错的处理：
+   第一行命令运行报错的处理：
    多数情况下是依赖包未找到，如 poco not found，查找此包并安装：
 
     apt-cahe search poco | grep (-i) poco
