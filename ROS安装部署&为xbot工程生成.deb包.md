@@ -29,7 +29,7 @@
 
     rosdep install --from-paths src --ignore-src --rosdistro kinetic -y
 
-6. 隔离构建catkin工作区：
+6. 隔离编译：
 
     ./src/catkin/bin/catkin_make_isolated --install -DCMAKE_BUILD_TYPE=Release
 
